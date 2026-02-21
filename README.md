@@ -17,3 +17,9 @@ the things im able to make now is:
 [10-dom.html](https://github.com/user-attachments/files/25239724/10-dom.html)
 [09-dom.html](https://github.com/user-attachments/files/25239723/09-dom.html)
 [08-objects.html](https://github.com/user-attachments/files/25239722/08-objects.html)
+
+day2:
+tried fixing some bugs of my shopping cart(started 19/02/2026), but i just added that it renders the items u add, also made different files to organize all.
+[shopping-cart.js](https://github.com/user-attachments/files/25459543/shopping-cart.js)
+[shopping-cart.css](https://github.com/user-attachments/files/25459542/shopping-cart.css)
+[shopping-cart.html](https://github.com/user-attachments/files/25459541/shopping-cart.html)
